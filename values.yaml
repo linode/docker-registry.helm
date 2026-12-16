@@ -91,6 +91,8 @@ storage: filesystem
 secrets:
   haSharedSecret: ""
   htpasswd: ""
+  s3: {}
+  s3RegionEndpoint: {}
 # Secrets for Azure
 #   azure:
 #     accountName: ""
